@@ -52,7 +52,7 @@ O portfólio está publicado em produção com deploy contínuo via **Vercel**:
 | :--- | :--- |
 | **Início (`#inicio`)** | Apresentação principal (Hero), badge de disponibilidade profissional em tempo real, CTAs rápidos e moldura visual com cartões flutuantes. |
 | **Sobre Mim (`#sobre`)** | Perfil profissional unindo a formação em Análise e Desenvolvimento de Sistemas à experiência anterior em docência, comunicação assertiva e metodologias ágeis (Sprints). |
-| **Habilidades (`#habilidades`)** | Grade visual de competências técnicas (`HTML5`, `CSS3`, `JavaScript`, `Python`, `React`, `Figma`) e proficiência em idiomas (`Inglês` e `Espanhol`). |
+| **Habilidades (`#habilidades`)** | Grade visual de competências técnicas (`HTML5`, `CSS3`, `JavaScript`, `Python`, `React`, `Figma`, `Git`, `GitHub`) e proficiência em idiomas (`Inglês` e `Espanhol`). |
 | **Projetos (`#projetos`)** | Galeria de soluções desenvolvidas com ilustrações vetoriais (`SVG`) interativas, tags de tecnologias e links diretos para deploy e código-fonte. |
 | **Trajetória (`#experiencia`)** | Linha do tempo cronológica destacando formações acadêmicas (Fametro e Senac Amazonas) e experiências práticas (SEMED Manaus e IDESAM). |
 | **Contato (`#contato`)** | Canal direto via e-mail, telefone e redes profissionais (`LinkedIn`, `GitHub` e `Instagram`). |
