@@ -578,8 +578,8 @@ h3,
     background:
         radial-gradient(circle at 80% 50%,
             rgba(18, 97, 214, 0.20),transparent 30%),linear-gradient(120deg,#04101f 0%,#071a33 50%, #0b3d91 100%);
+            text-align: justify;
 }
-
 
 .conteudo-sobre {
     display: grid;
