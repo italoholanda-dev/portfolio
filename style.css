@@ -577,45 +577,127 @@ h3,
 .sobre {
     background:
         radial-gradient(circle at 80% 50%,
-            rgba(18, 97, 214, 0.20),transparent 30%),linear-gradient(120deg,#04101f 0%,#071a33 50%, #0b3d91 100%);
-            text-align: justify;
+            rgba(18, 97, 214, 0.20), transparent 30%),
+        linear-gradient(120deg, #04101f 0%, #071a33 50%, #0b3d91 100%);
+}
+
+.cabecalho-centralizado {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+
+.cabecalho-centralizado .numero-secao {
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #5494f4;
+    font-size: 13px;
+}
+
+.linha-decorativa-sobre {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #1261d6, #5494f4);
+    border-radius: 2px;
+    margin-top: 6px;
 }
 
 .conteudo-sobre {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 100px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
 }
-
 
 .texto-sobre {
-    max-width: 600px;
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 48px 56px;
+    background: rgba(8, 28, 54, 0.55);
+    border: 1px solid rgba(84, 148, 244, 0.18);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
 }
-
 
 .texto-destaque {
-    margin-bottom: 25px;
+    margin-bottom: 28px;
     color: var(--branco);
-    font-size: 24px;
-    font-weight: 600;
-    line-height: 1.4;
+    font-size: clamp(22px, 2.5vw, 30px);
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
 }
-
 
 .texto-sobre p:not(.texto-destaque) {
-    margin-bottom: 17px;
-    color: var(--cinza);
-    font-size: 15px;
+    margin-bottom: 22px;
+    color: #e6f0fc;
+    font-size: clamp(16.5px, 1.4vw, 19.5px);
+    line-height: 1.85;
+    text-align: justify;
 }
 
+.pilares-sobre {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 32px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pilar-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 18px;
+    border-radius: 50px;
+    background: rgba(18, 97, 214, 0.16);
+    border: 1px solid rgba(84, 148, 244, 0.3);
+    color: #d8e9ff;
+    font-size: 14px;
+    font-weight: 500;
+    transition: var(--transicao);
+}
+
+.pilar-item i {
+    color: #5494f4;
+}
+
+.pilar-item:hover {
+    background: rgba(18, 97, 214, 0.28);
+    border-color: #5494f4;
+    transform: translateY(-2px);
+}
+
+.acao-sobre {
+    display: flex;
+    justify-content: center;
+    margin-top: 28px;
+}
 
 .link-texto {
     display: inline-flex;
+    align-items: center;
     gap: 12px;
-    margin-top: 10px;
-    color: var(--azul-principal);
-    font-size: 14px;
+    padding: 12px 26px;
+    border-radius: 8px;
+    background: rgba(84, 148, 244, 0.12);
+    border: 1px solid rgba(84, 148, 244, 0.35);
+    color: #6da8ff;
+    font-size: 16px;
     font-weight: 700;
+    transition: var(--transicao);
+}
+
+.link-texto:hover {
+    background: var(--azul-principal);
+    border-color: var(--azul-principal);
+    color: #ffffff;
+    transform: translateY(-2px);
 }
 
 
@@ -1600,6 +1682,14 @@ h3,
         max-width: 180px;
         padding: 24px 16px;
     }
+
+    .texto-sobre {
+        padding: 34px 26px;
+    }
+
+    .texto-sobre p:not(.texto-destaque) {
+        text-align: left;
+    }
 }
 
 /* Smartphones Padrão */
@@ -1676,6 +1766,17 @@ h3,
 
     .texto-destaque {
         font-size: 20px;
+    }
+
+    .texto-sobre {
+        padding: 26px 20px;
+    }
+
+    .pilar-item {
+        font-size: 13px;
+        padding: 8px 14px;
+        width: 100%;
+        justify-content: center;
     }
 
     .cartao-informacao {
