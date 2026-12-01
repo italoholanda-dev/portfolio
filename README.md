@@ -2,14 +2,6 @@
 
 # 💻 Portfólio Profissional — Italo Holanda Neves
 
-**Desenvolvedor Web Full-Stack | Análise e Desenvolvimento de Sistemas | UI/UX**
-
-[![Vercel Deploy](https://img.shields.io/badge/Vercel-Online-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-italo-murex.vercel.app/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-[![Responsive](https://img.shields.io/badge/Design-100%25%20Responsivo-1261d6?style=for-the-badge)]()
-
 <p align="center">
   <a href="#-sobre-o-projeto">Sobre</a> •
   <a href="#-acesso-em-produção">Demonstração</a> •
@@ -27,7 +19,7 @@
 
 ## 📌 Sobre o Projeto
 
-Este repositório contém o código-fonte do meu site de portfolio oficial, desenvolvido para centralizar minhas competências técnicas, trajetória acadêmica e projetos práticos nas áreas de **Desenvolvimento de Software**.
+Este repositório contém o código-fonte do meu site de portfolio oficial, desenvolvido para centralizar minhas competências técnicas, trajetória acadêmica e projetos práticos.
 
 ---
 
@@ -146,19 +138,12 @@ Para clonar e executar este projeto em sua máquina local com o **VS Code**:
 4. **Execute no navegador:**
    - Utilize a extensão **Live Server** no VS Code clicando em *"Go Live"*, ou simplesmente abra o arquivo `index.html` diretamente no seu navegador de preferência.
 
----
+## 👨‍💻 Autor
 
-## 👨‍💻 Autor e Contato
-
-Desenvolvido por **Italo Holanda Neves** — Graduando em Análise e Desenvolvimento de Sistemas (Faculdade de Tecnologia Senac Amazonas) e Desenvolvedor Web no IDESAM.
+Desenvolvido por **Italo Holanda Neves**
 
 - 💼 **LinkedIn:** [linkedin.com/in/italo-holanda](https://www.linkedin.com/in/italo-holanda/)
 - 🐙 **GitHub:** [github.com/italoholanda-dev](https://github.com/italoholanda-dev)
 - 📧 **E-mail:** [italoholanda90@gmail.com](mailto:italoholanda90@gmail.com)
 - 📸 **Instagram:** [@italoholanda_01](https://www.instagram.com/italoholanda_01/)
 
----
-
-<div align="center">
-  <sub>© 2026 Italo Holanda Neves. Todos os direitos reservados.</sub>
-</div>
